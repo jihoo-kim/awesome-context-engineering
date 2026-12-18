@@ -60,6 +60,7 @@ Image source: https://blog.langchain.com/context-engineering-for-agents/
 - [recomp](https://github.com/carriex/recomp) ![](https://img.shields.io/github/stars/carriex/recomp.svg?style=social) RECOMP: Improving Retrieval-Augmented LMs with Compression and Selective Augmentation.
 - [CompAct](https://github.com/dmis-lab/CompAct) (`dmis-lab`) ![](https://img.shields.io/github/stars/dmis-lab/CompAct.svg?style=social) CompAct: Compressing Retrieved Documents Actively for Question Answering
 - [QGC](https://github.com/XMUDeepLIT/QGC) (`XMUDeepLIT`) ![](https://img.shields.io/github/stars/XMUDeepLIT/QGC.svg?style=social) Retaining Key Information under High Compression Rates: Query-Guided Compressor for LLMs
+- [foldmark-studio](https://github.com/abdullahhassan5147-ops/foldmark-studio) (`abdullahhassan5147-ops`) ![](https://img.shields.io/github/stars/abdullahhassan5147-ops/foldmark-studio.svg?style=social) Local-first context engine: cited, token-budgeted context packages from your own files for AI chats and agents (CLI/MCP/Android), Rust with zero external crates.
 
 
 ## 📦 Isolate Context
