@@ -54,6 +54,7 @@ Image source: https://blog.langchain.com/context-engineering-for-agents/
 - [Selective_Context](https://github.com/liyucheng09/Selective_Context) ![](https://img.shields.io/github/stars/liyucheng09/Selective_Context.svg?style=social) Compress your input to ChatGPT or other LLMs, to let them process 2x more content and save 40% memory and GPU time.
 - [Toolkit-for-Prompt-Compression](https://github.com/3DAgentWorld/Toolkit-for-Prompt-Compression) (`3DAgentWorld`) ![](https://img.shields.io/github/stars/3DAgentWorld/Toolkit-for-Prompt-Compression.svg?style=social) Toolkit for Prompt Compression
 - [500xCompressor](https://github.com/ZongqianLi/500xCompressor) ![](https://img.shields.io/github/stars/ZongqianLi/500xCompressor.svg?style=social) 500xCompressor: Generalized Prompt Compression for Large Language Models
+- [claude-limit-saver](https://github.com/aaqilmohamedkt/claude-limit-saver) (`aaqilmohamedkt`) ![](https://img.shields.io/github/stars/aaqilmohamedkt/claude-limit-saver.svg?style=social) Zero-dependency Rust CLI that locally compresses prompts/context, estimates tokens, dedupes logs, compacts JSON, and summarizes chats with deterministic heuristics (no network or API key; token counts are estimates).
 
 ### RAG compression
 - [xRAG](https://github.com/Hannibal046/xRAG) ![](https://img.shields.io/github/stars/Hannibal046/xRAG.svg?style=social) xRAG: Extreme Context Compression for Retrieval-augmented Generation with One Token
